@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Knowledge Check - Group Nelly</title>
+    <style>
+        /* Base styles */
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            line-height: 1.6;
+            background-color: #f8f8f8;
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Main container for the paper */
+        .container {
+            max-width: 800px;
+            margin: 2rem auto;
+            padding: 2.5rem;
+            background-color: #ffffff;
+            border: 1px solid #d1d1d1;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+            border-radius: 8px;
+        }
+
+        /* Header */
+        .question-paper-header {
+            text-align: center;
+            border-bottom: 2px solid #000;
+            padding-bottom: 1rem;
+            margin-bottom: 2rem;
+        }
+
+        .question-paper-header h1 {
+            font-size: 2.5rem;
+            margin: 0;
+            color: #000;
+        }
+
+        .question-paper-header p {
+            font-size: 1.25rem;
+            margin: 0.5rem 0 0;
+        }
+
+        /* General instructions */
+        .instructions {
+            font-size: 1.1rem;
+            font-style: italic;
+            background-color: #fdfdfd;
+            border: 1px dashed #ccc;
+            padding: 1rem;
+            margin-bottom: 2rem;
+            border-radius: 4px;
+        }
+
+        /* Section styling */
+        .section {
+            margin-bottom: 2.5rem;
+            padding-top: 1rem;
+            border-top: 1px solid #eee;
+        }
+
+        .section h2 {
+            font-size: 1.75rem;
+            margin-bottom: 1rem;
+            color: #000;
+        }
+
+        /* Reference blocks (quotes, tables, code) */
+        .reference-block {
+            background-color: #f9f9f9;
+            border: 1px solid #e0e0e0;
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+            border-radius: 4px;
+        }
+
+        .reference-block blockquote {
+            margin: 0;
+            font-style: italic;
+        }
+
+        .reference-block blockquote p {
+            margin: 0.5rem 0;
+        }
+
+        .reference-block pre {
+            font-family: 'Courier New', Courier, monospace;
+            background-color: #f0f0f0;
+            padding: 1rem;
+            border-radius: 4px;
+            white-space: pre-wrap;
+            font-size: 1.1rem;
+        }
+
+        /* Table styling */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 1rem;
+            font-size: 1.1rem;
+        }
+
+        table th, table td {
+            border: 1px solid #000;
+            padding: 0.75rem;
+            text-align: left;
+        }
+
+        table th {
+            background-color: #f0f0f0;
+            font-weight: bold;
+        }
+
+        /* Question formatting */
+        .question {
+            margin-bottom: 1.5rem;
+        }
+
+        .question-text {
+            font-size: 1.2rem;
+            font-weight: bold;
+            display: block;
+            margin-bottom: 0.5rem;
+        }
+
+        .hint {
+            font-size: 1rem;
+            font-style: italic;
+            color: #555;
+            margin-left: 1.5rem;
+        }
+
+        /* NEW Answer box styling */
+        .answer-box-short, .answer-box-long {
+            width: 100%;
+            box-sizing: border-box; /* Ensures padding doesn't affect width */
+            font-family: 'Times New Roman', Times, serif;
+            font-size: 1.1rem;
+            padding: 0.5rem;
+            margin-top: 0.75rem;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            background-color: #fdfdfd;
+        }
+        
+        .answer-box-long {
+            height: 4rem; /* Taller box for sentence answers */
+            resize: vertical;
+        }
+
+        /* Grading Section */
+        .grading-section {
+            background-color: #fffaf0;
+            border: 2px dashed #ffc107;
+            padding: 1.5rem;
+            border-radius: 8px;
+            margin-top: 3rem;
+        }
+        
+        .grading-section h2 {
+            text-align: center;
+            color: #d95300;
+            margin-top: 0;
+        }
+        
+        .grading-section textarea {
+            width: 100%;
+            height: 150px;
+            font-family: 'Times New Roman', Times, serif;
+            font-size: 1.1rem;
+            padding: 0.5rem;
+            box-sizing: border-box; /* Important for 100% width */
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            margin-top: 0.5rem;
+        }
+
+        .grading-section .score-input {
+            font-size: 1.25rem;
+            font-weight: bold;
+            margin: 1rem 0;
+        }
+        
+        .grading-section .score-input input {
+            font-size: 1.25rem;
+            font-weight: bold;
+            width: 50px;
+            text-align: center;
+            border: none;
+            border-bottom: 2px solid #333;
+        }
+
+        .download-btn {
+            display: block;
+            width: 100%;
+            font-family: 'Times New Roman', Times, serif;
+            font-size: 1.2rem;
+            font-weight: bold;
+            text-align: center;
+            padding: 0.75rem;
+            background-color: #0a6847; /* Green from animation */
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            margin-top: 1rem;
+            cursor: pointer;
+            border: none;
+            box-sizing: border-box;
+        }
+        
+        .download-btn:hover {
+            background-color: #085036;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header class="question-paper-header">
+            <h1>Project Knowledge Check</h1>
+            <p>Group Nelly: Greenery Thai Herbal Hair Oil</p>
+        </header>
+
+        <p class="instructions">
+            **Instructions:** Please answer the following questions based on your project manual. These questions are designed to check your understanding of the core scientific principles, manufacturing procedures, and safety protocols before you begin.
+        </p>
+
+        <!-- SECTION 1 -->
+        <section class="section">
+            <h2>Section 1: Formulation & Safety Principles</h2>
+
+            <div class="reference-block">
+                <strong>Reference 1: Key Safety Principles</strong>
+                <blockquote>
+                    <p><strong>CRITICAL:</strong> This is an <strong>Anhydrous (Waterless) Formula</strong>.</p>
+                    <p><strong>Forbidden:</strong> Fresh juices, aloe gel, water.</p>
+                    <p><strong>Reason:</strong> Water promotes microbial growth (bacteria, mold) and requires a broad-spectrum preservative system, which this formula does not have.</p>
+                    <p><strong>Vitamin E:</strong> Is an <strong>antioxidant</strong>, <em>not</em> a preservative.</p>
+                </blockquote>
+            </div>
+
+            <div class="question">
+                <label for="q1" class="question-text">1. Based on <strong>Reference 1</strong>, what *type* of ingredient (one word) is strictly forbidden in this formula?</label>
+                <p class="hint"><strong>Hint:</strong> The formula is described as "anhydrous."</p>
+                <input type="text" id="q1" name="q1" class="answer-box-short">
+            </div>
+
+            <div class="question">
+                <label for="q2" class="question-text">2. Why is this type of ingredient forbidden?</label>
+                <p class="hint"><strong>Hint:</strong> What grows in wet environments that doesn't grow in pure oil?</p>
+                <textarea id="q2" name="q2" class="answer-box-long"></textarea>
+            </div>
+
+            <div class="reference-block">
+                <strong>Reference 2: Component Functions</strong>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Component</th>
+                            <th>Primary Function</th>
+                            <th>Does NOT...</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Preservative</strong></td>
+                            <td>Kills or stops the growth of microbes (bacteria, mold, yeast).</td>
+                            <td>Stop oil rancidity.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Antioxidant</strong></td>
+                            <td>Stops oils from reacting with oxygen (oxidizing), which causes rancidity.</td>
+                            <td>Kill microbes.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="question">
+                <label for="q3" class="question-text">3. According to <strong>Reference 2</strong>, what is the scientific purpose of adding Vitamin E to the oil?</label>
+                <p class="hint"><strong>Hint:</strong> It stops the oils from "going bad" or smelling off over time.</p>
+                <textarea id="q3" name="q3" class="answer-box-long"></textarea>
+            </div>
+
+            <div class="question">
+                <label for="q4" class="question-text">4. What specific function does Vitamin E *not* perform in this formula?</label>
+                <p class="hint"><strong>Hint:</strong> Refer to <strong>Reference 2</strong>. What is the *other* component's function?</p>
+                <textarea id="q4" name="q4" class="answer-box-long"></textarea>
+            </div>
+        </section>
+
+        <!-- SECTION 2 -->
+        <section class="section">
+            <h2>Section 2: Manufacturing & Procedure</h2>
+
+            <div class="reference-block">
+                <strong>Reference 3: Simplified Manufacturing Flow</strong>
+                <pre>`[Fresh Botanicals]` → `[Step 5]` → `[Dried Botanicals]` → `[Warm Infusion]` → `[Step 7]` → `[Strained Oil]` → `[Blending]` → `[Final Product]`</pre>
+            </div>
+
+            <div class="question">
+                <label for="q5" class="question-text">5. According to <strong>Reference 3</strong>, what is the *very first* manufacturing step (`Step 5`), and why is it critical for this anhydrous formula?</label>
+                <p class="hint"><strong>Hint:</strong> You cannot infuse wet ingredients and keep the formula "waterless."</p>
+                <textarea id="q5" name="q5" class="answer-box-long"></textarea>
+            </div>
+
+            <div class="question">
+                <label for="q6" class="question-text">6. What specific heating equipment is required for the "Warm Infusion" step to maintain a safe and stable temperature?</label>
+                <p class="hint"><strong>Hint:</strong> This equipment uses steam for gentle, indirect heat.</p>
+                <input type="text" id="q6" name="q6" class="answer-box-short">
+            </div>
+
+            <div class="question">
+                <label for="q7" class="question-text">7. As shown in <strong>Reference 3</strong> (`Step 7`), what must you do after the oil infusion is finished and cooled, but *before* adding the Vitamin E?</label>
+                <p class="hint"><strong>Hint:</strong> You must remove all the solid plant parts from the liquid oil.</p>
+                <input type="text" id="q7" name="q7" class="answer-box-short">
+            </div>
+        </section>
+
+        <!-- SECTION 3 -->
+        <section class="section">
+            <h2>Section 3: Experimental Design & Data Analysis</h2>
+
+            <div class="reference-block">
+                <strong>Reference 4: Example Batch Plan (Table 4.1)</strong>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Sample</th>
+                            <th>Coconut Oil (%)</th>
+                            <th>Almond Oil (%)</th>
+                            <th>Infusion (g/100g)</th>
+                            <th>Vit E (%)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>A</strong></td>
+                            <td>70%</td>
+                            <td>30%</td>
+                            <td>7.5g</td>
+                            <td>0.5%</td>
+                        </tr>
+                        <tr>
+                            <td><strong>B</strong></td>
+                            <td>50%</td>
+                            <td>50%</td>
+                            <td>7.5g</td>
+                            <td>0.5%</td>
+                        </tr>
+                        <tr>
+                            <td><strong>C</strong></td>
+                            <td>30%</td>
+                            <td>70%</td>
+                            <td>7.5g</td>
+                            <td>0.5%</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="question">
+                <label for="q8" class="question-text">8. In the experiment shown in <strong>Reference 4</strong>, what is the single *independent variable* that is being tested across Samples A, B, and C?</label>
+                <p class="hint"><strong>Hint:</strong> Look at the table. Which column's values are being changed *on purpose*?</p>
+                <input type="text" id="q8" name="q8" class="answer-box-short">
+            </div>
+
+            <div class="question">
+                <label for="q9" class="question-text">9. What safety procedure is mandatory 24 hours *before* panelists can perform the full scalp test?</label>
+                <p class="hint"><strong>Hint:</strong> You must check for an allergic reaction on a small area of skin first.</p>
+                <input type="text" id="q9" name="q9" class="answer-box-short">
+            </div>
+
+            <div class="reference-block">
+                <strong>Reference 5: Hypothetical Test Results (Greasy Feel)</strong>
+                <p><em>(This is a 1-5 rating scale where 1 = Very Low Greasiness and 5 = Very High Greasiness)</em></p>
+                <pre>
+  5 |                         █
+  4 |                         █
+Score 3 |           █           █
+  2 |           █           █
+  1 |     █     █           █
+    +-------------------------
+        Sample A  Sample B  Sample C
+                </pre>
+            </div>
+
+            <div class="question">
+                <label for="q10" class="question-text">10. Look at the "Decision Rule" in your manual (sec 4.3) and <strong>Reference 5</strong> above. For the "Greasy feel" metric, is a higher score or a lower score considered better?</label>
+                <p class="hint"><strong>Hint:</strong> For a good hair oil, do you want *more* greasiness or *less* greasiness on your hair after rinsing?</p>
+                <input type="text" id="q10" name="q10" class="answer-box-short">
+            </div>
+        </section>
+
+        <!-- SECTION 4: GRADING -->
+        <section class="grading-section">
+            <h2>Grading Report (Instructor Use Only)</h2>
+            
+            <div class="score-input">
+                <label for="total-score">Total Score: </label>
+                <input type="text" id="total-score" name="total-score"> / 10
+            </div>
+
+            <label for="instructor-notes"><strong>Instructor Notes & Feedback:</strong></label>
+            <textarea id="instructor-notes" name="instructor-notes" placeholder="Record student answers, observations, and feedback here..."></textarea>
+            
+            <button class="download-btn" onclick="downloadAnswerKey()">Download Answer Key & Rubric</button>
+        </section>
+
+    </div>
+
+    <script>
+        function downloadAnswerKey() {
+            // 1. Define the content of the answer key file
+            const fileContent = `
+                <!DOCTYPE html>
+                <html lang="en">
+                <head>
+                    <title>Answer Key - Group Nelly</title>
+                    <style>
+                        body { font-family: 'Times New Roman', Times, serif; line-height: 1.6; max-width: 800px; margin: 2rem auto; padding: 2rem; border: 1px solid #000; }
+                        h1 { text-align: center; }
+                        h2 { border-bottom: 1px solid #ccc; padding-bottom: 5px; }
+                        .question { font-weight: bold; margin-top: 1rem; }
+                        .answer { color: #0a6847; font-size: 1.1rem; border: 1px dashed #ccc; padding: 10px; background: #f9f9f9; }
+                    </style>
+                </head>
+                <body>
+                    <h1>Answer Key & Grading Rubric</h1>
+                    <p>Use this guide to grade the Group Nelly knowledge check. Each question is worth 1 point.</p>
+
+                    <h2>Section 1</h2>
+                    <p class="question">1. Based on Reference 1, what *type* of ingredient (one word) is strictly forbidden in this formula?</p>
+                    <p class="answer">**Answer:** Water (or water-based, aqueous)</p>
+
+                    <p class="question">2. Why is this type of ingredient forbidden?</p>
+                    <p class="answer">**Answer:** It promotes microbial growth (bacteria/mold) and the formula has no preservative.</p>
+
+                    <p class="question">3. According to Reference 2, what is the scientific purpose of adding Vitamin E to the oil?</p>
+                    <p class="answer">**Answer:** It is an antioxidant (or) It stops the oil from going rancid (oxidizing).</p>
+
+                    <p class="question">4. What specific function does Vitamin E *not* perform in this formula?</p>
+                    <p class="answer">**Answer:** It does not kill microbes (or) It is not a preservative.</p>
+
+                    <h2>Section 2</h2>
+                    <p class="question">5. According to Reference 3, what is the *very first* manufacturing step (Step 5), and why is it critical for this anhydrous formula?</p>
+                    <p class="answer">**Answer:** Drying (or dehydrating) the botanicals. It's
+                    critical to remove all water to keep the formula anhydrous.</p>
+
+                    <p class="question">6. What specific heating equipment is required for the "Warm Infusion" step to maintain a safe and stable temperature?</p>
+                    <p class="answer">**Answer:** A double boiler (or water bath).</p>
+
+                    <p class="question">7. As shown in Reference 3 (Step 7), what must you do after the oil infusion is finished and cooled, but *before* adding the Vitamin E?</p>
+                    <p class="answer">**Answer:** Strain the oil (or filter the oil / remove the solid botanicals).</p>
+
+                    <h2>Section 3</h2>
+                    <p class="question">8. In the experiment shown in Reference 4, what is the single *independent variable* that is being tested across Samples A, B, and C?</p>
+                    <p class="answer">**Answer:** The oil blend ratio (or the percentage of Coconut and Almond oil).</p>
+
+                    <p class="question">9. What safety procedure is mandatory 24 hours *before* panelists can perform the full scalp test?</p>
+                    <p class="answer">**Answer:** A patch test (to check for allergies).</p>
+
+                    <p class="question">10. For the "Greasy feel" metric, is a higher score or a lower score considered better?</p>
+                    <p class="answer">**Answer:** A lower score. (The goal is low greasiness).</p>
+
+                </body>
+                </html>
+            `;
+
+            // 2. Create a data URI
+            const dataUri = 'data:text/html;charset=utf-8,' + encodeURIComponent(fileContent);
+
+            // 3. Create a temporary link element
+            const link = document.createElement('a');
+            link.setAttribute('href', dataUri);
+            link.setAttribute('download', 'Answer_Key_Group_Nelly.html');
+            
+            // 4. Simulate a click to trigger the download
+            document.body.appendChild(link); // Required for Firefox
+            link.click();
+            document.body.removeChild(link);
+        }
+    </script>
+
+</body>
+</html>
